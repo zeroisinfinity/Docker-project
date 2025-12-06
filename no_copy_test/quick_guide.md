@@ -7,7 +7,7 @@
 ```
 
 ## 📦 Prerequisites
-- git clone https://github.com/zeroisinfinity/lets_docker.git
+- git clone https://github.com/zeroisinfinity/Docker-project.git
 - Docker installed 🐳, Python 3.8+ 🐍
 
 ## 🧭 Navigation System Setup (optional but recommended)
