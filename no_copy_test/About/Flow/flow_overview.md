@@ -13,7 +13,7 @@ flowchart TD
     classDef successNode fill:#e8f5e9,stroke:#2e7d32,stroke-width:3px,color:#1b5e20,font-weight:bold
     
     %% ========== NODES ==========
-    A["📦 Clone Repository<br/><span style='font-size:12px;color:#555'>Get the project files</span><hr style='margin:5px 0'/><code>git clone https://github.com/.../lets_docker.git</code>"]
+    A["📦 Clone Repository<br/><span style='font-size:12px;color:#555'>Get the project files</span><hr style='margin:5px 0'/><code>git clone https://github.com/.../Docker-project.git</code>"]
     B["🧭 Install Navigation<br/><span style='font-size:12px;color:#555'>Optional: Quick directory access</span><hr style='margin:5px 0'/><code>./install_nav.sh</code>"]
     C["🏗️ Build Docker Image<br/><span style='font-size:12px;color:#555'>Create application container</span><hr style='margin:5px 0'/><code>./build_img.sh</code>"]
     D["🔐 Generate Secret Key<br/><span style='font-size:12px;color:#555'>Secure your application</span><hr style='margin:5px 0'/><code>python3 manage.py shell</code>"]
