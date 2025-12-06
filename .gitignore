@@ -1,0 +1,21 @@
+# IDEs
+.idea/
+*.iml
+*.xml
+*.log
+# Python
+__pycache__/
+*.pyc
+# Database
+*.sqlite3
+*.db
+# Archives
+*.zip
+# Environment variables
+.env
+*.swp
+# Keep requirements.txt - it's needed for Docker builds
+# *.txt
+GUIDE_my.md
+
+
