@@ -106,7 +106,6 @@ Before you begin, ensure you have the following installed:
 - Git
 - MySQL server (running locally)
 
-Your Django application will be available at: **http://localhost:8000**
 
 ## 📁 Project Structure (key area: no_copy_test)
 
